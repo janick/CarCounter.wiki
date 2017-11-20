@@ -26,6 +26,10 @@ It receives the pressure sensor data via its UART1 Rx input which, thankfully, i
 
 ![Complete System](https://i.imgur.com/5Q4bpFQ.jpg)
 
-From there, it is a "simple" matter of programming to monitor the data stream, recognize pressure increases, and translate those increases into direction of travel and speed. I even added a measure of the wheel base just for fun. Because the CHIP has integrated Wifi networking, it is connected to my home Wifi, allowing me to work on the software wirelessly from the comfort of my home while the entire apparatus sits by the roadside. Eventually, the traffic data will be automatically uploaded to Dropbox on an hourly basis for safe-keeping.
+From there, it is a "simple" matter of programming to monitor the data stream, recognize pressure increases, and translate those increases into direction of travel and speed. I even added a measure of the wheel base just for fun. Note: the caption in the picture below should say "12in @ 48ms".
+
+![Analysis](https://i.imgur.com/Jh37LjE.png)
+
+Because the CHIP has integrated Wifi networking, it is connected to my home Wifi, allowing me to work on the software wirelessly from the comfort of my home while the entire apparatus sits by the roadside. Eventually, the traffic data will be automatically uploaded to Dropbox on an hourly basis for safe-keeping.
 
 ![Roadside](https://i.imgur.com/8aV5SUc.jpg)
