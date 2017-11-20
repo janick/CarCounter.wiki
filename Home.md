@@ -14,13 +14,15 @@ I used two MPS20N0040D-D pressure sensors. [This blog](http://langster1980.blogs
 
 ***ADC***
 
-As I did not have an ADC in hand, I used a Teensy 2.0 to perform the analog-to-digital conversion. All it does is sample the two analog signals, then send the sampled values, along with a timestamp, on its Serial1 output. At 16MHz, it can sample both pressure hoses once every millisecond, plenty to detect cars traveling up to 60mph.
+As I did not have an ADC in hand, I used a Teensy 2.0 to perform the analog-to-digital conversion. All it does is sample the two analog signals, then send the sampled values, along with a timestamp, on its Serial1 output (see the Dumb_ADC sketch). At 16MHz, it can sample both pressure hoses once every millisecond, plenty to detect cars traveling up to 60mph.
 
 A better long-term solution would be to use a two-channel ADC chip on the pressure sensor board.
 
 ***Processing***
 
-The data processing is done by a [Next Thing Co.'s C.H.I.P. computer](http://www.chip-community.org/index.php/Main_Page). It receives the pressure sensor data via its UART1 Rx input which, thankfully, is 5V-tolerant. However, to ensure the CHIP boots unimpeded, I have to delay the sample data stream by some time (30 secs) before sending data to the UART1 Rx pin. Using a prototyping cape board, I mounted the Teensy 2.0 on the CHIP headers, using its 5V output to supply both the Teensy 2.0 and the analog sensor board.
+The data processing is done by a [Next Thing Co.'s C.H.I.P. computer](http://www.chip-community.org/index.php/Main_Page). At 1GHz, it has plenty of processing power to process the data in real-time. 
+
+It receives the pressure sensor data via its UART1 Rx input which, thankfully, is 5V-tolerant. However, to ensure the CHIP boots unimpeded, I have to delay the sample data stream by some time (30 secs) before sending data to the UART1 Rx pin. Using a prototyping cape board, I mounted the Teensy 2.0 on the CHIP headers, using its 5V output to supply both the Teensy 2.0 and the analog sensor board.
 
 ![Complete System](https://i.imgur.com/5Q4bpFQ.jpg)
 
