@@ -16,9 +16,9 @@ A better long-term solution would be to use a two-channel ADC chip on the pressu
 
 ***Processing***
 
-The data processing is done by a Next Thing Co.'s C.H.I.P. computer. It receives the pressure sensor data via its UART1 Rx input which, thankfully, is 5V-tolerant. However, to ensure the CHIP boots unimpeded, I have to delay the sample data stream by some time (30 secs) before sending data to the UART1 Rx pin. Using a prototyping cape board, I mounted the Teensy 2.0 on the CHIP headers, using its 5V output to supply both the Teensy 2.0 and the analog sensor board.
+The data processing is done by a [Next Thing Co.'s C.H.I.P. computer](http://www.chip-community.org/index.php/Main_Page). It receives the pressure sensor data via its UART1 Rx input which, thankfully, is 5V-tolerant. However, to ensure the CHIP boots unimpeded, I have to delay the sample data stream by some time (30 secs) before sending data to the UART1 Rx pin. Using a prototyping cape board, I mounted the Teensy 2.0 on the CHIP headers, using its 5V output to supply both the Teensy 2.0 and the analog sensor board.
 
-From there, it is a "simple" matter of programming to monitor the data stream, recognize pressure increases, and translate those increases into direction of travel and speed. I even added a measure of the wheel base just for fun.
+From there, it is a "simple" matter of programming to monitor the data stream, recognize pressure increases, and translate those increases into direction of travel and speed. I even added a measure of the wheel base just for fun. Because the CHIP has integrated Wifi networking, it is connected to my home Wifi, allowing me to work on the software wirelessly from the comfort of my home while the entire apparatus sits by the roadside.
 
 
 
