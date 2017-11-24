@@ -6,7 +6,7 @@ One of the key design constraints is the very short time required for a car to c
 
 **Pressure Sensor**
 
-I used two MPS20N0040D-D pressure sensors. [This blog](http://langster1980.blogspot.com/2014/11/how-to-use-pressure-sensor-with.html) helped with the initial concept. I used a simpler non-inverting amplifier, each fed into a MPC3202 ADC.
+I used two MPS20N0040D-D pressure sensors. [This blog](http://langster1980.blogspot.com/2014/11/how-to-use-pressure-sensor-with.html) helped with the initial concept. I used a pair of simpler non-inverting amplifier, each fed into a MPC3202 ADC. Even though the OpAmps are supplied using 5V, the amplified signals does not go above 3V and thus can be safely fed into the ADC which is powered using 3.3V for direct connection to the CPU.
 
 ![](https://i.imgur.com/3V1WD0q.png)
 
@@ -20,6 +20,6 @@ From there, it is a "simple" matter of programming to monitor the data stream, r
 
 ![Analysis](https://i.imgur.com/Jh37LjE.png)
 
-Because the CHIP has integrated Wifi networking, it is connected to my home Wifi, allowing me to work on the software wirelessly from the comfort of my home while the entire apparatus sits by the roadside. Eventually, the traffic data will be automatically uploaded to Dropbox on an hourly basis for safe-keeping.
+Because the CHIP has integrated Wifi networking, it is connected to my home Wifi, allowing me to work on the software wirelessly from the comfort of my home while the entire apparatus sits by the roadside. The traffic data is automatically uploaded to Dropbox on a daily basis for safe-keeping.
 
 ![Roadside](https://i.imgur.com/8aV5SUc.jpg)
