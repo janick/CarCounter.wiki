@@ -20,7 +20,7 @@ From there, it is a "simple" matter of programming to monitor the data stream, r
 
 ![Data Analysis](https://i.imgur.com/Jh37LjE.png)
 
-![Results](https://imgur.com/3N8HLDa)
+![Results](https://i.imgur.com/3N8HLDa.png)
 
 Because the CHIP has integrated Wifi networking, it is connected to my home Wifi, allowing me to work on the software wirelessly from the comfort of my home while the entire apparatus sits by the roadside. The traffic data is automatically uploaded to Dropbox on a daily basis for safe-keeping.
 
