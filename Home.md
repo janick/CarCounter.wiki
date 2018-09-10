@@ -12,6 +12,8 @@ I used two MPS20N0040D-D pressure sensors. [This blog](http://langster1980.blogs
 
 ![](https://i.imgur.com/3V1WD0q.png)
 
+![Tada!](https://i.imgur.com/BthTSaS.jpg)
+
 ***Processing***
 
 The data processing is done by a [Next Thing Co.'s C.H.I.P. computer](http://www.chip-community.org/index.php/Main_Page). At 1GHz, it has plenty of processing power to process the data in real-time. The PCB for the pressure sensor and ADC plugs directly in one of the header, which also supplies power. 
