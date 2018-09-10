@@ -18,7 +18,9 @@ The pressure sensor data is read out using GPIO pins to generate the serial data
 
 From there, it is a "simple" matter of programming to monitor the data stream, recognize pressure increases, and translate those increases into direction of travel and speed. I even added a measure of the wheel base just for fun. Note: the caption in the picture below should say "12in @ 48ms".
 
-![Analysis](https://i.imgur.com/Jh37LjE.png)
+![Data Analysis](https://i.imgur.com/Jh37LjE.png)
+
+![Results](https://imgur.com/a/mdASHsU)
 
 Because the CHIP has integrated Wifi networking, it is connected to my home Wifi, allowing me to work on the software wirelessly from the comfort of my home while the entire apparatus sits by the roadside. The traffic data is automatically uploaded to Dropbox on a daily basis for safe-keeping.
 
