@@ -2,6 +2,8 @@ I wanted to collect hard data on the day-to-day traffic on my single-lane street
 
 I decided to explore a pressure based system, like the old bell triggers in full service gas stations. By laying two hoses across the street with a known gap, I could easily compute the speed of vehicles as they roll over the hoses.
 
+![Roadside](https://i.imgur.com/8aV5SUc.jpg)
+
 One of the key design constraints is the very short time required for a car to cross the space between the two pressure hoses. Using a 1ft separation, a car traveling at 15mph will cross that gap in 45ms.
 
 **Pressure Sensor**
@@ -24,4 +26,6 @@ From there, it is a "simple" matter of programming to monitor the data stream, r
 
 Because the CHIP has integrated Wifi networking, it is connected to my home Wifi, allowing me to work on the software wirelessly from the comfort of my home while the entire apparatus sits by the roadside. The traffic data is automatically uploaded to Dropbox on a daily basis for safe-keeping.
 
-![Roadside](https://i.imgur.com/8aV5SUc.jpg)
+Once the data is uploaded to my laptop, I can then analyze it and generate pretty graphs that make the traffic patterns easy to identify. Can you spot it??
+
+![Pretty Graph](https://i.imgur.com/gnTw3ly.jpg)
