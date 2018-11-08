@@ -2,7 +2,7 @@ I wanted to collect hard data on the day-to-day traffic on my single-lane street
 
 I decided to explore a pressure based system, like the old bell triggers in full service gas stations. By laying two hoses across the street with a known gap, I could easily compute the speed of vehicles as they roll over the hoses.
 
-![Roadside](https://imgur.com/3PeAnv5)
+![Roadside](https://i.imgur.com/3PeAnv5.jpg)
 
 One of the key design constraints is the very short time required for a car to cross the space between the two pressure hoses. Using a 1ft separation, a car traveling at 15mph will cross that gap in 45ms.
 
