@@ -14,7 +14,7 @@ I used two MPS20N0040D-D pressure sensors. [This blog](http://langster1980.blogs
 
 ![Tada!](https://i.imgur.com/BthTSaS.jpg)
 
-If you want to build your own, you can simply [order a copy of my board from OSH Park](https://oshpark.com/shared_projects/m0qOIWgd).
+If you want to build your own, you can simply [order a copy of my board from OSH Park](https://oshpark.com/shared_projects/m0qOIWgd). The uphill hose connects to the left sensor.
 
 ***Processing***
 
