@@ -18,7 +18,7 @@ If you want to build your own, you can simply [order a copy of my board from OSH
 
 ***Processing***
 
-The data processing is done by a [Next Thing Co.'s C.H.I.P. computer](http://www.chip-community.org/index.php/Main_Page). At 1GHz, it has plenty of processing power to process the data in real-time. The PCB for the pressure sensor and ADC plugs directly in one of the header, which also supplies power. 
+The data processing is done by a [Next Thing Co.'s C.H.I.P. computer](http://www.chip-community.org/index.php/Main_Page) (as it is no longer available, a Raspberry Pi-Zero-W could be used instead). At 1GHz, it has plenty of processing power to process the data in real-time. The PCB for the pressure sensor and ADC plugs directly in one of the header, which also supplies power. 
 
 The pressure sensor data is read out using GPIO pins to generate the serial data interface protocol. Initial testing shows that, without any other processing, I can sample both pressure sensors every 0,3ms approximately, which provide plenty of resolution for a 12inch gap between the hoses.
 
