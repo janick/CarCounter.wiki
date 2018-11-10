@@ -22,7 +22,7 @@ The data processing is done by a [Next Thing Co.'s C.H.I.P. computer](http://www
 
 The pressure sensor data is read out using GPIO pins to generate the serial data interface protocol. Initial testing shows that, without any other processing, I can sample both pressure sensors every 0,3ms approximately, which provide plenty of resolution for a 12inch gap between the hoses.
 
-From there, it is a "simple" matter of programming to monitor the data stream, recognize pressure increases, and translate those increases into direction of travel and speed. I even added a measure of the wheel base just for fun. Note: the caption in the picture below should say "12in @ 48ms".
+From there, it is a "simple" matter of programming to monitor the data stream, recognize pressure increases, and translate those increases into direction of travel and speed. I even added a measure of the wheel base just for fun. Pressure data is in the first two colummns, and a usec-resolution timestamp is in the 3rd. Note: the caption in the picture below should say "12in @ 48ms".
 
 ![Data Analysis](https://i.imgur.com/Jh37LjE.png)
 
